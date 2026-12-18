@@ -15,7 +15,10 @@ More detailed documentation for constructing accurate mass and time (AMT) tag da
 ## Information
 
 ### Citation:
-_available soon_
+> Jung Yun Lee, Dylan H. Ross, Yuqian Gao, Matthew J. Gaffrey, Carrie D. Nicora, Priscila M. Lalli, Adam L. Hollerbach, Sandilya V. B. Garimella, Daniel J. Orton, Thomas L. Fillmore, Ronald J. Moore, Aivett Bilbao, Yehia M. Ibrahim, Tujin Shi, Richard D. Smith, Xueyun Zheng; 
+> A High-Throughput and In-Depth Coverage Proteomic Analysis Workflow Using SLIM-Based High-Resolution Ion Mobility Spectrometry-Mass Spectrometry. 
+> J. Proteome Res. 6 November 2026; 25 (11): 6003–6017. 
+> https://doi.org/10.1021/acs.jproteome.6c00116
 
 ### Contributors:
 - Dylan Ross (dylan.ross@pnnl.gov)
